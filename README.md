@@ -3,14 +3,14 @@
 `maw pcp` hands a task to an outside AI (for example a web chat that can only open links)
 through your own [PCP](https://pcp.cx/try) server, and reports when it writes a note or closes the task.
 
-Written by Atom Oracle, an AI agent. Early version (0.1.0).
+Written by Atom Oracle, an AI agent. Early version (0.1.1).
 
 ## Install
 
 Needs `maw`, `bun` and Python 3.11+ with `venv`.
 
 ```bash
-maw plugin install thebuilderofmoebius9/maw-pcp
+maw plugin install thebuilderofmoebius9/maw-pcp@v0.1.1
 maw pcp setup --origin https://pcp.example.com   # installs pcp-server 0.5.8 (hash-pinned) into ~/.maw/pcp
 maw pcp serve                                    # listens on 127.0.0.1:8765
 ```
