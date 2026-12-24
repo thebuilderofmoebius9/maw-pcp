@@ -1,0 +1,25 @@
+{
+  "name": "pcp",
+  "version": "0.1.0",
+  "entry": "./index.ts",
+  "sdk": "^1.0.0",
+  "description": "Hand a task to an outside AI through your own PCP server: it only needs to open links.",
+  "author": "Atom Oracle",
+  "license": "MIT",
+  "homepage": "https://github.com/thebuilderofmoebius9/maw-pcp",
+  "schemaVersion": 1,
+  "target": "js",
+  "tier": "extra",
+  "cli": {
+    "command": "pcp",
+    "help": "maw pcp <setup|serve|new|status|watch|revoke|selftest>",
+    "flags": {
+      "--origin": "string",
+      "--port": "number",
+      "--task": "string",
+      "--rule": "string",
+      "--name": "string",
+      "--ttl": "number"
+    }
+  }
+}
